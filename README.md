@@ -71,4 +71,4 @@ A interface apresentará duas opções:
 2. **Limpeza por URL:** Digite as URLs completas na caixa de texto (uma por linha) e clique em "Limpar URLs Específicas".
 
 ---
-**Desenvolvido com 💙 por HubApp | Launcher Tecnologia.**
+**Desenvolvido com 💙 por HubApp | Launcher Tech.**
