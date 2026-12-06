@@ -3,8 +3,8 @@
 Um módulo Addon leve, nativo e direto ao ponto para WHMCS que permite aos administradores gerenciar e limpar o cache da Cloudflare diretamente pelo painel administrativo. Desenvolvido para facilitar o dia a dia de quem atualiza templates, arquivos estáticos ou precisa forçar a atualização de páginas específicas do sistema.
 
 **Versão:** 1.1  
-**Autor:** HubApp  
-**Compatibilidade:** WHMCS 8.x / 7.x  
+**Autor:** Laucnher Tech 
+**Compatibilidade:** WHMCS 9.x / 8.x
 
 ## ✨ Funcionalidades
 
@@ -71,4 +71,4 @@ A interface apresentará duas opções:
 2. **Limpeza por URL:** Digite as URLs completas na caixa de texto (uma por linha) e clique em "Limpar URLs Específicas".
 
 ---
-**Desenvolvido com 💙 por HubApp | Launcher Tech.**
+**Desenvolvido com 💙 por Launcher Tech.**
