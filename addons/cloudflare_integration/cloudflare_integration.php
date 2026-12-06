@@ -3,11 +3,11 @@
  * Cloudflare Cache Purge Plugin for WHMCS
  *
  * @package    WHMCS
- * @author     HubApp
- * @copyright  HubApp
+ * @author     Launcher Tech
+ * @copyright  Launcher Tech
  * @license    MIT
  * @version    1.1
- * @link       https://hubapp.com.br/
+ * @link       https://launcher.com.br/
  */
 
 if (!defined("WHMCS")) {
@@ -18,9 +18,9 @@ function cloudflare_integration_config() {
     return [
         'name' => 'Cloudflare - Limpeza de Cache',
         'description' => 'Módulo para limpeza do cache global ou por URLs específicas na Cloudflare direto do painel.',
-        'author' => 'HubApp', // Autor atualizado
+        'author' => 'Launcher',
         'language' => 'portuguese-br',
-        'version' => '1.1', // Versão mantida
+        'version' => '1.1',
         'fields' => [
             'apiToken' => [
                 'FriendlyName' => 'API Token',
